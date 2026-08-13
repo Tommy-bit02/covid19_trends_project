@@ -1,0 +1,3 @@
+The raw source file owid-covid-data.csv (~94 MB) is NOT bundled.
+Regenerate all clean/ outputs by running:  python3 etl_build.py
+(downloads OWID + JHU raw data from their archived GitHub repos).

@@ -1,0 +1,26 @@
+# Raw source (regenerate with: python3 etl_build.py) — ~94 MB, not tracked
+data/owid-covid-data.csv
+data/jhu_recovered_global.csv
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Excel lock files
+~$*.xlsx
+
+# Power BI cache
+*.pbix.tmp
+
+# NOTE: data/clean/fact_covid_daily.csv is ~59 MB. GitHub accepts it (warns >50 MB).
+# For a leaner repo, uncomment the next line and regenerate with etl_build.py:
+# data/clean/fact_covid_daily.csv

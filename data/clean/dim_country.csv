@@ -1,0 +1,238 @@
+iso_code,location,continent,population,population_density,median_age,gdp_per_capita,life_expectancy,human_development_index,hospital_beds_per_thousand,income_tier
+ABW,Aruba,North America,106459,584.8,41.2,35973.78,76.29,,,High
+AFG,Afghanistan,Asia,41128772,54.42,18.6,1803.99,64.83,0.51,0.5,Low
+AGO,Angola,Africa,35588996,23.89,16.8,5819.5,61.15,0.58,,Lower-middle
+AIA,Anguilla,North America,15877,,,,81.88,,,
+ALB,Albania,Europe,2842318,104.87,38.0,11803.43,78.57,0.8,2.89,Lower-middle
+AND,Andorra,Europe,79843,163.76,,,83.73,0.87,,
+ARE,United Arab Emirates,Asia,9441138,112.44,34.0,67293.48,77.97,0.89,1.2,High
+ARG,Argentina,South America,45510324,16.18,31.9,18933.91,76.67,0.84,5.0,Upper-middle
+ARM,Armenia,Asia,2780472,102.93,35.7,8787.58,75.09,0.78,4.2,Lower-middle
+ASM,American Samoa,Oceania,44295,278.2,,,73.74,,,
+ATG,Antigua and Barbuda,North America,93772,231.84,32.1,21490.94,77.02,0.78,3.8,Upper-middle
+AUS,Australia,Oceania,26177410,3.2,37.9,44648.71,83.44,0.94,3.84,High
+AUT,Austria,Europe,8939617,106.75,44.4,45436.69,81.54,0.92,7.37,High
+AZE,Azerbaijan,Asia,10358078,119.31,32.4,15847.42,73.0,0.76,4.7,Upper-middle
+BDI,Burundi,Africa,12889583,423.06,17.5,702.22,61.58,0.43,0.8,Low
+BEL,Belgium,Europe,11655923,375.56,41.8,42658.58,81.63,0.93,5.64,High
+BEN,Benin,Africa,13352864,99.11,18.8,2064.24,61.77,0.55,0.5,Low
+BES,Bonaire Sint Eustatius and Saba,North America,27052,,,,77.79,,,
+BFA,Burkina Faso,Africa,22673764,70.15,17.6,1703.1,61.58,0.45,0.4,Low
+BGD,Bangladesh,Asia,171186368,1265.04,27.5,3523.98,72.59,0.63,0.8,Low
+BGR,Bulgaria,Europe,6781955,65.18,44.7,18563.31,75.05,0.82,7.45,Upper-middle
+BHR,Bahrain,Asia,1472237,1935.91,32.4,43290.7,77.29,0.85,2.0,High
+BHS,Bahamas,North America,409989,39.5,34.3,27717.85,73.92,0.81,2.9,High
+BIH,Bosnia and Herzegovina,Europe,3233530,68.5,42.5,11713.9,77.4,0.78,3.5,Lower-middle
+BLM,Saint Barthelemy,North America,10994,,,,,,,
+BLR,Belarus,Europe,9534956,46.86,40.3,17167.97,74.79,0.82,11.0,Upper-middle
+BLZ,Belize,North America,405285,16.43,25.0,7824.36,74.62,0.72,1.3,Lower-middle
+BMU,Bermuda,North America,64207,1308.82,,50669.32,82.59,,,High
+BOL,Bolivia,South America,12224114,10.2,25.4,6885.83,71.51,0.72,1.1,Lower-middle
+BRA,Brazil,South America,215313504,25.04,33.5,14103.45,75.88,0.76,2.2,Upper-middle
+BRB,Barbados,North America,281646,664.46,39.8,16978.07,79.19,0.81,5.8,Upper-middle
+BRN,Brunei,Asia,449002,81.35,32.4,71809.25,75.86,0.84,2.7,High
+BTN,Bhutan,Asia,782457,21.19,28.6,8708.6,71.78,0.65,1.7,Lower-middle
+BWA,Botswana,Africa,2630300,4.04,25.8,15807.37,69.59,0.74,1.8,Upper-middle
+CAF,Central African Republic,Africa,5579148,7.48,18.3,661.24,53.28,0.4,1.0,Low
+CAN,Canada,North America,38454328,4.04,41.4,44017.59,82.43,0.93,2.5,High
+CHE,Switzerland,Europe,8740471,214.24,43.1,57410.17,83.78,0.96,4.53,High
+CHL,Chile,South America,19603736,24.28,35.4,22767.04,80.18,0.85,2.11,Upper-middle
+CHN,China,Asia,1425887360,147.67,38.7,15308.71,76.91,0.76,4.34,Upper-middle
+CIV,Cote d'Ivoire,Africa,28160548,76.4,18.7,3601.01,57.78,0.54,,Low
+CMR,Cameroon,Africa,27914542,50.88,18.8,3364.93,59.29,0.56,1.3,Low
+COD,Democratic Republic of Congo,Africa,99010216,35.88,17.0,808.13,60.68,0.48,,Low
+COG,Congo,Africa,5970430,15.4,19.0,4881.41,64.57,0.57,,Lower-middle
+COK,Cook Islands,Oceania,17032,,,,76.25,,,
+COL,Colombia,South America,51874028,44.22,32.2,13254.95,77.29,0.77,1.71,Upper-middle
+COM,Comoros,Africa,836783,437.35,20.4,1413.89,64.32,0.55,2.2,Low
+CPV,Cape Verde,Africa,593162,135.58,25.7,6222.55,72.98,0.66,2.1,Lower-middle
+CRI,Costa Rica,North America,5180836,96.08,33.6,15525.0,80.28,0.81,1.13,Upper-middle
+CUB,Cuba,North America,11212198,110.41,43.1,,78.8,0.78,5.2,
+CUW,Curacao,North America,191173,362.64,41.7,,78.88,,,
+CYM,Cayman Islands,North America,68722,256.5,,49903.03,83.92,,,High
+CYP,Cyprus,Europe,896007,127.66,37.3,32415.13,80.98,0.89,3.4,High
+CZE,Czechia,Europe,10493990,137.18,43.3,32605.91,79.38,0.9,6.63,High
+DEU,Germany,Europe,83369840,237.02,46.6,45229.24,81.33,0.95,8.0,High
+DJI,Djibouti,Africa,1120851,41.28,25.4,2705.41,67.11,0.52,1.4,Low
+DMA,Dominica,North America,72758,98.57,,9673.37,75.0,0.74,3.8,Lower-middle
+DNK,Denmark,Europe,5882259,136.52,42.3,46682.52,80.9,0.94,2.5,High
+DOM,Dominican Republic,North America,11228821,222.87,27.6,14600.86,74.08,0.76,1.6,Upper-middle
+DZA,Algeria,Africa,44903228,17.35,29.1,13913.84,76.88,0.75,1.9,Upper-middle
+ECU,Ecuador,South America,18001002,66.94,28.1,10581.94,77.01,0.76,1.5,Lower-middle
+EGY,Egypt,Africa,110990096,98.0,25.3,10550.21,71.99,0.71,1.6,Lower-middle
+ERI,Eritrea,Africa,3684041,44.3,19.3,1510.46,66.32,0.46,0.7,Low
+ESH,Western Sahara,Africa,576005,,28.4,,70.26,,,
+ESP,Spain,Europe,47558632,93.1,45.5,34272.36,83.56,0.9,2.97,High
+EST,Estonia,Europe,1326064,31.03,42.7,29481.25,78.74,0.89,4.69,High
+ETH,Ethiopia,Africa,123379928,104.96,19.8,1729.93,66.6,0.48,0.3,Low
+FIN,Finland,Europe,5540745,18.14,42.8,40585.72,81.91,0.94,3.28,High
+FJI,Fiji,Oceania,929769,49.56,28.6,8702.98,67.44,0.74,2.3,Lower-middle
+FLK,Falkland Islands,South America,3801,,,,81.44,,,
+FRA,France,Europe,67813000,122.58,42.0,38605.67,82.66,0.9,5.98,High
+FRO,Faroe Islands,Europe,53117,35.31,,,80.67,,,
+FSM,Micronesia (country),Oceania,114178,150.78,23.0,3299.46,67.88,0.62,,Low
+GAB,Gabon,Africa,2388997,7.86,23.1,16562.41,66.47,0.7,6.3,Upper-middle
+GBR,United Kingdom,Europe,67508936,272.9,40.8,39753.24,81.32,0.93,2.54,High
+GEO,Georgia,Asia,3744385,65.03,38.7,9745.08,73.77,0.81,2.6,Lower-middle
+GGY,Guernsey,Europe,63329,,,,,,,
+GHA,Ghana,Africa,33475870,126.72,21.1,4227.63,64.07,0.61,0.9,Lower-middle
+GIB,Gibraltar,Europe,32677,3457.1,,,79.93,,,
+GIN,Guinea,Africa,13859349,51.76,19.0,1998.93,61.6,0.48,0.3,Low
+GLP,Guadeloupe,North America,395762,,43.4,,82.14,,,
+GMB,Gambia,Africa,2705995,207.57,17.5,1561.77,62.05,0.5,1.1,Low
+GNB,Guinea-Bissau,Africa,2105580,66.19,19.4,1548.68,58.32,0.48,,Low
+GNQ,Equatorial Guinea,Africa,1674916,45.19,22.4,22604.87,58.74,0.59,2.1,Upper-middle
+GRC,Greece,Europe,10384972,83.48,45.3,24574.38,82.24,0.89,4.21,Upper-middle
+GRD,Grenada,North America,125459,317.13,29.4,13593.88,72.4,0.78,3.7,Upper-middle
+GRL,Greenland,North America,56494,0.14,,,71.7,,,
+GTM,Guatemala,North America,17843914,157.83,22.9,7423.81,74.3,0.66,0.6,Lower-middle
+GUF,French Guiana,South America,304568,,25.3,,79.95,,,
+GUM,Guam,Oceania,171783,304.13,31.4,,80.07,,,
+GUY,Guyana,South America,808727,3.95,26.3,7435.05,69.91,0.68,1.6,Lower-middle
+HKG,Hong Kong,Asia,7488863,7039.71,44.8,56054.92,84.86,0.95,,High
+HND,Honduras,North America,10432858,82.8,24.9,4541.8,75.27,0.63,0.7,Lower-middle
+HRV,Croatia,Europe,4030361,73.73,44.0,22669.8,78.49,0.85,5.54,Upper-middle
+HTI,Haiti,North America,11585003,398.45,24.3,1653.17,64.0,0.51,0.7,Low
+HUN,Hungary,Europe,9967304,108.04,43.4,26777.56,76.88,0.85,7.02,Upper-middle
+IDN,Indonesia,Asia,275501344,145.72,29.3,11188.74,71.72,0.72,1.04,Lower-middle
+IMN,Isle of Man,Europe,84534,147.87,,,81.4,,,
+IND,India,Asia,1417173120,450.42,28.2,6426.67,69.66,0.64,0.53,Lower-middle
+IRL,Ireland,Europe,5023108,69.87,38.7,67335.29,82.3,0.96,2.96,High
+IRN,Iran,Asia,88550568,49.83,32.4,19082.62,76.68,0.78,1.5,Upper-middle
+IRQ,Iraq,Asia,44496124,88.12,20.0,15663.99,70.6,0.67,1.4,Upper-middle
+ISL,Iceland,Europe,372903,3.4,37.3,46482.96,82.99,0.95,2.91,High
+ISR,Israel,Asia,9449000,402.61,30.6,33132.32,82.97,0.92,2.99,High
+ITA,Italy,Europe,59037472,205.86,47.9,35220.08,83.51,0.89,3.18,High
+JAM,Jamaica,North America,2827382,266.88,31.4,8193.57,74.47,0.73,1.7,Lower-middle
+JEY,Jersey,Europe,110796,,,,,,,
+JOR,Jordan,Asia,11285875,109.28,23.2,8337.49,74.53,0.73,1.4,Lower-middle
+JPN,Japan,Asia,123951696,347.78,48.2,39002.22,84.63,0.92,13.05,High
+KAZ,Kazakhstan,Asia,19397998,6.68,30.6,24055.59,73.6,0.82,6.7,Upper-middle
+KEN,Kenya,Africa,54027484,87.32,20.0,2993.03,66.7,0.6,1.4,Low
+KGZ,Kyrgyzstan,Asia,6630621,32.33,26.3,3393.47,71.45,0.7,4.5,Low
+KHM,Cambodia,Asia,16767851,90.67,25.6,3645.07,69.82,0.59,0.8,Low
+KIR,Kiribati,Oceania,131237,143.7,23.2,1981.13,68.37,0.63,1.9,Low
+KNA,Saint Kitts and Nevis,North America,47681,212.86,,24654.38,76.23,0.78,2.3,Upper-middle
+KOR,South Korea,Asia,51815808,527.97,43.4,35938.37,83.03,0.92,12.27,High
+KWT,Kuwait,Asia,4268886,232.13,33.7,65530.54,75.49,0.81,2.0,High
+LAO,Laos,Asia,7529477,29.72,24.4,6397.36,67.92,0.61,1.5,Lower-middle
+LBN,Lebanon,Asia,5489744,594.56,31.1,13367.56,78.93,0.74,2.9,Upper-middle
+LBR,Liberia,Africa,5302690,49.13,19.2,752.79,64.1,0.48,0.8,Low
+LBY,Libya,Africa,6812344,3.62,29.0,17881.51,72.91,0.72,3.7,Upper-middle
+LCA,Saint Lucia,North America,179872,293.19,34.9,12951.84,76.2,0.76,1.3,Upper-middle
+LIE,Liechtenstein,Europe,39355,237.01,,,82.49,0.92,2.4,
+LKA,Sri Lanka,Asia,21832150,341.96,34.1,11669.08,76.98,0.78,3.6,Lower-middle
+LSO,Lesotho,Africa,2305826,73.56,22.2,2851.15,54.33,0.53,,Low
+LTU,Lithuania,Europe,2750058,45.14,43.5,29524.26,75.93,0.88,6.56,High
+LUX,Luxembourg,Europe,647601,231.45,39.7,94277.96,82.25,0.92,4.51,High
+LVA,Latvia,Europe,1850654,31.21,43.9,25063.85,75.29,0.87,5.57,Upper-middle
+MAC,Macao,Asia,695180,20546.77,39.2,104861.85,84.24,,,High
+MAF,Saint Martin (French part),North America,31816,590.53,,,82.08,,,
+MAR,Morocco,Africa,37457976,80.08,29.6,7485.01,76.68,0.69,1.1,Lower-middle
+MCO,Monaco,Europe,36491,19347.5,,,86.75,,13.8,
+MDA,Moldova,Europe,3272993,123.66,37.6,5189.97,71.9,0.75,5.8,Lower-middle
+MDG,Madagascar,Africa,29611718,43.95,19.6,1416.44,67.04,0.53,0.2,Low
+MDV,Maldives,Asia,523798,1454.43,30.6,15183.62,78.92,0.74,,Upper-middle
+MEX,Mexico,North America,127504120,66.44,29.3,17336.47,75.05,0.78,1.38,Upper-middle
+MHL,Marshall Islands,Oceania,41593,295.15,,3819.2,73.7,0.7,2.7,Low
+MKD,North Macedonia,Europe,2093606,82.6,39.1,13111.21,75.8,0.77,4.28,Upper-middle
+MLI,Mali,Africa,22593598,15.2,16.4,2014.31,59.31,0.43,0.1,Low
+MLT,Malta,Europe,533293,1454.04,42.4,36513.32,82.53,0.9,4.49,High
+MMR,Myanmar,Asia,54179312,81.72,29.1,5591.6,67.13,0.58,0.9,Lower-middle
+MNE,Montenegro,Europe,627082,46.28,39.1,16409.29,76.88,0.83,3.86,Upper-middle
+MNG,Mongolia,Asia,3398373,1.98,28.6,11840.85,69.87,0.74,7.0,Lower-middle
+MNP,Northern Mariana Islands,Oceania,49574,119.88,,,76.74,,,
+MOZ,Mozambique,Africa,32969520,37.73,17.7,1136.1,60.85,0.46,0.7,Low
+MRT,Mauritania,Africa,4736146,4.29,20.3,3597.63,64.92,0.55,,Low
+MSR,Montserrat,North America,4413,,,,74.16,,,
+MTQ,Martinique,North America,367512,,45.7,,82.54,,,
+MUS,Mauritius,Africa,1299478,622.96,37.4,20292.74,74.99,0.8,3.4,Upper-middle
+MWI,Malawi,Africa,20405318,197.52,18.1,1095.04,64.26,0.48,1.3,Low
+MYS,Malaysia,Asia,33938216,96.25,29.9,26808.16,76.16,0.81,1.9,Upper-middle
+MYT,Mayotte,Africa,326113,,20.1,,79.46,,,
+NAM,Namibia,Africa,2567024,3.08,22.0,9541.81,63.71,0.65,,Lower-middle
+NCL,New Caledonia,Oceania,289959,15.34,33.4,,77.55,,,
+NER,Niger,Africa,26207982,16.95,15.1,926.0,62.42,0.39,0.3,Low
+NGA,Nigeria,Africa,218541216,209.59,18.1,5338.45,54.69,0.54,,Lower-middle
+NIC,Nicaragua,North America,6948395,51.67,27.3,5321.44,74.48,0.66,0.9,Lower-middle
+NIU,Niue,Oceania,1952,,,,73.71,,,
+NLD,Netherlands,Europe,17564020,508.54,43.2,48472.54,82.28,0.94,3.32,High
+NOR,Norway,Europe,5434324,14.46,39.7,64800.06,82.4,0.96,3.6,High
+NPL,Nepal,Asia,30547586,204.43,25.0,2442.8,70.78,0.6,0.3,Low
+NRU,Nauru,Oceania,12691,682.45,,12895.64,59.96,,5.0,Upper-middle
+NZL,New Zealand,Oceania,5185289,18.21,37.9,36085.84,82.29,0.93,2.61,High
+OMN,Oman,Asia,4576300,14.98,30.7,37960.71,77.86,0.81,1.6,High
+PAK,Pakistan,Asia,235824864,255.57,23.5,5034.71,67.27,0.56,0.6,Lower-middle
+PAN,Panama,North America,4408582,55.13,29.7,22267.04,78.51,0.82,2.3,Upper-middle
+PCN,Pitcairn,Oceania,47,,,,,,,
+PER,Peru,South America,34049588,25.13,29.1,12236.71,76.74,0.78,1.6,Lower-middle
+PHL,Philippines,Asia,115559008,351.87,25.2,7599.19,71.23,0.72,1.0,Lower-middle
+PLW,Palau,Oceania,18084,47.24,,13240.4,73.7,0.83,4.8,Upper-middle
+PNG,Papua New Guinea,Oceania,10142625,18.22,22.6,3823.19,64.5,0.56,,Low
+POL,Poland,Europe,39857144,124.03,41.8,27216.44,78.73,0.88,6.62,Upper-middle
+PRI,Puerto Rico,North America,3252412,376.23,38.2,35044.67,80.1,,,High
+PRK,North Korea,Asia,26069416,211.7,35.3,,72.27,,13.2,
+PRT,Portugal,Europe,10270857,112.37,46.2,27936.9,82.05,0.86,3.39,High
+PRY,Paraguay,South America,6780745,17.14,26.5,8827.01,74.25,0.73,1.3,Lower-middle
+PSE,Palestine,Asia,5250076,778.2,20.4,4449.9,74.05,0.71,,Lower-middle
+PYF,French Polynesia,Oceania,306292,77.32,32.7,,77.66,,,
+QAT,Qatar,Asia,2695131,227.32,31.9,116935.6,80.23,0.85,1.2,High
+REU,Reunion,Africa,974062,,36.0,,80.48,,,
+ROU,Romania,Europe,19659270,85.13,43.0,23313.2,76.05,0.83,6.89,Upper-middle
+RUS,Russia,Europe,144713312,8.82,39.6,24765.95,72.58,0.82,8.05,Upper-middle
+RWA,Rwanda,Africa,13776702,494.87,20.3,1854.21,69.02,0.54,,Low
+SAU,Saudi Arabia,Asia,36408824,15.32,31.9,49045.41,75.13,0.85,2.7,High
+SDN,Sudan,Africa,46874200,23.26,19.7,4466.51,65.31,0.51,0.8,Lower-middle
+SEN,Senegal,Africa,17316452,82.33,18.7,2470.58,67.94,0.51,,Low
+SGP,Singapore,Asia,5637022,7915.73,42.4,85535.38,83.62,0.94,2.4,High
+SHN,Saint Helena,Africa,5401,,,,80.56,,,
+SLB,Solomon Islands,Oceania,724272,21.84,20.8,2205.92,73.0,0.57,1.4,Low
+SLE,Sierra Leone,Africa,8605723,104.7,19.1,1390.3,54.7,0.45,,Low
+SLV,El Salvador,North America,6336393,307.81,27.6,7292.46,73.32,0.67,1.3,Lower-middle
+SMR,San Marino,Europe,33690,556.67,,56861.47,84.97,,3.8,High
+SOM,Somalia,Africa,17597508,23.5,16.8,,57.4,,0.9,
+SPM,Saint Pierre and Miquelon,North America,5885,,,,81.07,,,
+SRB,Serbia,Europe,6871547,80.29,41.2,14048.88,76.0,0.81,5.61,Upper-middle
+SSD,South Sudan,Africa,10913172,,19.2,1569.89,57.85,0.43,,Low
+STP,Sao Tome and Principe,Africa,227393,212.84,18.7,3052.71,70.39,0.62,2.9,Low
+SUR,Suriname,South America,618046,3.61,29.6,13767.12,71.68,0.74,3.1,Upper-middle
+SVK,Slovakia,Europe,5643455,113.13,41.2,30155.15,77.54,0.86,5.82,High
+SVN,Slovenia,Europe,2119843,102.62,44.5,31400.84,81.32,0.92,4.5,High
+SWE,Sweden,Europe,10549349,24.72,41.0,46949.28,82.8,0.94,2.22,High
+SWZ,Eswatini,Africa,1201680,79.49,21.5,7738.98,60.19,0.61,2.1,Lower-middle
+SXM,Sint Maarten (Dutch part),North America,44192,1209.09,,36327.23,78.95,,,High
+SYC,Seychelles,Africa,107135,208.35,36.2,26382.29,73.4,0.8,3.6,Upper-middle
+SYR,Syria,Asia,22125242,,21.7,,72.7,0.57,1.5,
+TCA,Turks and Caicos Islands,North America,45726,37.31,,,80.22,,,
+TCD,Chad,Africa,17723312,11.83,16.7,1768.15,54.24,0.4,,Low
+TGO,Togo,Africa,8848700,143.37,19.4,1429.81,61.04,0.52,0.7,Low
+THA,Thailand,Asia,71697024,135.13,40.1,16277.67,77.15,0.78,2.1,Upper-middle
+TJK,Tajikistan,Asia,9952789,64.28,23.3,2896.91,71.1,0.67,4.8,Low
+TKL,Tokelau,Oceania,1893,,,,81.86,,,
+TKM,Turkmenistan,Asia,6430777,12.25,26.9,16389.02,68.19,0.72,7.4,Upper-middle
+TLS,East Timor,Asia,1341298,87.18,18.0,6570.1,69.5,0.61,5.9,Lower-middle
+TON,Tonga,Oceania,106867,150.03,22.3,5425.62,70.91,0.72,2.6,Lower-middle
+TTO,Trinidad and Tobago,North America,1531043,266.89,36.2,28763.07,73.51,0.8,3.0,High
+TUN,Tunisia,Africa,12356116,74.23,32.7,10849.3,76.7,0.74,2.3,Lower-middle
+TUR,Turkey,Asia,85341248,104.91,31.6,25129.34,77.69,0.82,2.81,Upper-middle
+TUV,Tuvalu,Oceania,11335,373.07,,3575.1,67.57,,,Low
+TWN,Taiwan,Asia,23893396,,42.2,,80.46,,,
+TZA,Tanzania,Africa,65497752,64.7,17.7,2683.3,65.46,0.53,0.7,Low
+UGA,Uganda,Africa,47249588,213.76,16.4,1697.71,63.37,0.54,0.5,Low
+UKR,Ukraine,Europe,39701744,77.39,41.4,7894.39,72.06,0.78,8.8,Lower-middle
+URY,Uruguay,South America,3422796,19.75,35.6,20551.41,77.91,0.82,2.8,Upper-middle
+USA,United States,North America,338289856,35.61,38.3,54225.45,78.86,0.93,2.77,High
+UZB,Uzbekistan,Asia,34627648,76.13,28.2,6253.1,71.72,0.72,4.0,Lower-middle
+VAT,Vatican,Europe,808,,,,75.12,,,
+VCT,Saint Vincent and the Grenadines,North America,103959,281.79,31.8,10727.15,72.53,0.74,2.6,Lower-middle
+VEN,Venezuela,South America,28301700,36.25,29.0,16745.02,72.06,0.71,0.8,Upper-middle
+VGB,British Virgin Islands,North America,31332,207.97,,,79.07,,,
+VIR,United States Virgin Islands,North America,99479,306.48,42.2,,80.58,,,
+VNM,Vietnam,Asia,98186856,308.13,32.6,6171.88,75.4,0.7,2.6,Lower-middle
+VUT,Vanuatu,Oceania,326744,22.66,23.1,2921.91,70.47,0.61,,Low
+WLF,Wallis and Futuna,Oceania,11596,,,,79.94,,,
+WSM,Samoa,Oceania,222390,69.41,22.0,6021.56,73.32,0.72,,Lower-middle
+YEM,Yemen,Asia,33696612,53.51,20.3,1479.15,66.12,0.47,0.7,Low
+ZAF,South Africa,Africa,59893884,46.75,27.3,12294.88,64.13,0.71,2.32,Lower-middle
+ZMB,Zambia,Africa,20017670,23.0,17.7,3689.25,63.89,0.58,2.0,Low
+ZWE,Zimbabwe,Africa,16320539,42.73,19.6,1899.78,61.49,0.57,1.7,Low
